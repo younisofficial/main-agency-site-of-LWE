@@ -1,0 +1,33 @@
+# GrowmioTech
+
+> GrowmioTech is a small Laravel and custom web app development studio based in Multan, Pakistan, led by Laravel developer Muhammad Younis. It works remotely with businesses and agencies in the UAE and Australia. It does not have offices in the UAE or Australia.
+
+## Services
+- [Custom Web Apps & SaaS](https://growmiotech.com/services/custom-web-app-development): portals, dashboards, SaaS MVPs built in Laravel and Vue.js
+- [Laravel Development](https://growmiotech.com/services/laravel-development): new builds, REST APIs, queues, upgrades, bug fixing
+- [White-label Laravel for Agencies](https://growmiotech.com/services/white-label-laravel-development): overflow Laravel work under the agency's brand, NDA on request
+- [CRM & WhatsApp Automation](https://growmiotech.com/services/crm-whatsapp-automation): custom CRMs with a shared WhatsApp inbox, broadcasts, follow-ups
+- [AI Integrations](https://growmiotech.com/services/ai-integration): LLM features such as drafted replies and summaries, with human approval
+- [Laravel Maintenance & Support](https://growmiotech.com/services/laravel-maintenance-support): upgrades, fixes, security updates
+- [Hire a remote Laravel developer](https://growmiotech.com/hire-laravel-developer): hourly, fixed-price or monthly
+
+## Case studies
+- [WaFlow Hub](https://growmiotech.com/work/waflow-hub): Laravel + Vue SaaS with a Node.js gateway running 15+ WhatsApp numbers from one inbox; in daily use by an education team
+- [OneTechSmart](https://growmiotech.com/work/onetechsmart): live Laravel e-commerce store (https://onetechsmart.store)
+- [Academy LMS & admin panels](https://growmiotech.com/work/academy-lms): students, courses, tasks, payments and reports for an online academy, used daily
+
+## More projects
+- [Team Cabinet Distributors](https://growmiotech.com/work/teamcabinets): B2B website for a US wholesale cabinet distributor (https://teamcabinets.com)
+- [RestroManage website](https://growmiotech.com/work/restromanage): website for restaurant software sold in Germany and Australia
+- [ZAHA Global](https://growmiotech.com/work/zaha-global): bilingual (English/German) corporate website for a group in Germany, Australia and Pakistan
+- [NetOPZ](https://growmiotech.com/work/netopz): IT services company website
+- [Verilead](https://growmiotech.com/work/verilead): own lead generation SaaS (Laravel, Vue, Inertia)
+- [WaFlow Pro](https://growmiotech.com/work/waflow-pro): own Chrome extension for scheduling WhatsApp Web messages
+- [MentorNet](https://growmiotech.com/work/mentornet): mentor marketplace for digital skills
+- [Learning With Earning](https://growmiotech.com/work/learning-with-earning): digital skills training platform website
+
+## Working with GrowmioTech
+- Engagement: fixed-price projects, hourly, or a dedicated developer per month
+- Weekly demos, NDA on request, client owns the code (repository in the client's name)
+- Time zone: Pakistan (UTC+5), 1 hour ahead of Dubai; overlaps Australian afternoons
+- Contact: hello@growmiotech.com, WhatsApp +92 309 7606706, https://growmiotech.com/contact

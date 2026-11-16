@@ -1,0 +1,14 @@
+# =====================================================================
+# 301 redirect: agency.learningwithearning.org  →  https://growmiotech.com
+# NOT applied automatically. Use it only when you are sure the old
+# subdomain should send everyone (and Google) to growmiotech.com.
+#
+# WHERE: the .htaccess file in the document root of the OLD subdomain
+#        (agency.learningwithearning.org), at the very TOP of the file,
+#        before Laravel's own rewrite rules.
+# =====================================================================
+<IfModule mod_rewrite.c>
+    RewriteEngine On
+    RewriteCond %{HTTP_HOST} ^agency\.learningwithearning\.org$ [NC]
+    RewriteRule ^(.*)$ https://growmiotech.com/$1 [R=301,L]
+</IfModule>

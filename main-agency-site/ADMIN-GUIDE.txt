@@ -1,0 +1,20 @@
+GROWMIOTECH — ADMIN PANEL (contact form ki enquiries dekhne ke liye)
+====================================================================
+
+Admin login ka email: younisofficial2566@gmail.com  (config/admin.php mein)
+Password kisi file mein nahi hota. Database mein hash ho kar save hota hai.
+
+1) Login banana / password reset karna  (🌐 SERVER par, site ke folder mein):
+     php artisan admin:create
+   - Email poochega: Enter dabayen (younisofficial2566@gmail.com khud aa jayega)
+   - Password poochega: kam az kam 8 characters ka mazboot password likhein
+     (type karte waqt screen par nazar nahi aayega, yeh normal hai)
+
+2) Login:  🧭 browser mein  https://growmiotech.com/admin
+
+3) Login ke baad password badalna ho: Admin → "Password" page.
+
+Har enquiry:
+   - DB mein save hoti hai (yahan nazar aati hai)
+   - hello@growmiotech.com AUR younisofficial2566@gmail.com dono par email aati hai (SMTP set hone ke baad)
+   - Bhejne wale ko bhi ek "message mil gaya" ki confirmation email jati hai
